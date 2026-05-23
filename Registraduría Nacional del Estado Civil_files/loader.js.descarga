@@ -1,0 +1,7 @@
+const loader = document.getElementById('loader');
+
+window.addEventListener('load',()=>{
+    setTimeout(function () {
+        loader.classList.toggle('hidden');
+    }, 500)
+});
